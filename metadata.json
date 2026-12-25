@@ -1,0 +1,6 @@
+{
+  "name": "ศึกบอล อบต. ไร้กฎ",
+  "description": "เกมฟุตบอล อบต. สุดเดือด ไม่มีกฎ ไม่มีฟาวล์ เตะบอล ยิงสายฟ้า ต่อยหน้า เสียบขาคู่ กรรมการตาบอด เล่นได้ทั้งคนเดียวและ 2 คน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
